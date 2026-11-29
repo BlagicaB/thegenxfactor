@@ -83,3 +83,5 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 footer nav{display:flex;gap:1.25rem}
 footer nav a{color:var(--ink-soft);text-decoration:none}
 footer nav a:hover{color:var(--ink)}
+footer span a{color:var(--ink-soft);text-decoration:underline;text-underline-offset:2px}
+footer span a:hover{color:var(--ink)}
